@@ -2,3 +2,4 @@
 
 - 2025-09-09: add metadata generation script
 - 2025-09-09: add events for tracking
+- 2025-09-09: add pinata upload helper
