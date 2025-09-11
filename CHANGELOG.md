@@ -6,3 +6,4 @@
 - 2025-09-10: wire up wallet connect
 - 2025-09-11: style landing page
 - 2025-09-11: add collection config
+- 2025-09-11: add whitelist merkle verification
