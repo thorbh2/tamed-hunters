@@ -7,3 +7,4 @@
 - 2025-09-11: style landing page
 - 2025-09-11: add collection config
 - 2025-09-11: add whitelist merkle verification
+- 2025-09-13: add events for tracking
