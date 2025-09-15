@@ -8,3 +8,4 @@
 - 2025-09-11: add collection config
 - 2025-09-11: add whitelist merkle verification
 - 2025-09-13: add events for tracking
+- 2025-09-15: document deployment steps
