@@ -11,3 +11,4 @@
 - 2025-09-15: document deployment steps
 - 2025-09-15: add collection config
 - 2025-09-15: add collection config
+- 2025-09-17: add security notes
